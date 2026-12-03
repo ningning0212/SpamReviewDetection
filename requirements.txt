@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+matplotlib
+pyarrow
+underthesea
+pyvi
+emoji
+gdown
+jupyter

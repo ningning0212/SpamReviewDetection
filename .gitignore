@@ -1,0 +1,18 @@
+# Data and generated outputs (downloaded / written by the notebook)
+data/
+results/
+figs/
+*.parquet
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
